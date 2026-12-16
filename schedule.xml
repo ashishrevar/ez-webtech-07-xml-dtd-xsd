@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Technovate 2026: the fest schedule as data, not markup -->
+<schedule xmlns:org="https://sitaics.example/org">
+  <event id="hack01" org:hall="Auditorium">
+    <name>Hackathon</name>
+    <day>14 Feb</day>
+    <description><![CDATA[Build anything in <24 hours>, teams of up to four.]]></description>
+  </event>
+  <event id="ctf01" org:hall="Lab 3">
+    <name>Capture the Flag</name>
+    <day>15 Feb</day>
+    <description>Beginner friendly &amp; solo or paired.</description>
+  </event>
+</schedule>

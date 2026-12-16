@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE schedule [
+  <!ELEMENT schedule (event+)>
+  <!ELEMENT event (name, day, description)>
+  <!ATTLIST event id ID #REQUIRED>
+  <!ELEMENT name (#PCDATA)>
+  <!ELEMENT day (#PCDATA)>
+  <!ELEMENT description (#PCDATA)>
+  <!ENTITY fest "Technovate 2026">
+]>
+<schedule>
+  <event id="hack01">
+    <name>Hackathon at &fest;</name>
+    <day>14 Feb</day>
+    <description>Build anything in 24 hours.</description>
+  </event>
+</schedule>
